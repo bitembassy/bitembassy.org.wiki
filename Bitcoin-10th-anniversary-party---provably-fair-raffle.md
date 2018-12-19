@@ -6,7 +6,7 @@ On block #555256, we'll HMAC-SHA256 each handle using the hash of the block as t
 
 If the winner won't respond to us within 2 days or is otherwise unable to claim the prize, we'll go on to the next lowest hash, until we find someone who does.
 
-Find everything about the party on [meetup](https://www.meetup.com/bitcoin-il/events/256908356/) or [facebook](https://www.facebook.com/events/1994274880660738/)
+Find everything about the party on [meetup](https://www.meetup.com/bitcoin-il/events/256908356/) or [facebook](https://www.facebook.com/events/1994274880660738/)t
 
 
 An implementation of the code used to determine the winners order
@@ -29,8 +29,6 @@ $ node raffle.js 000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26
 ...
 ```
 
-The list of screen names will be determined by the web archive, even if different than what shows up on twitter.
-
-In case the textual description of the algorithm results in different ordering than the code, the code wins.
-
-If block #555256 is somehow mined before the snapshot, we will use block #555400 instead.
+* The list of screen names will be determined by the web archive, even if different than what shows up on twitter.
+* In case the textual description of the algorithm results in different ordering than the code, the code wins.
+* If block #555256 is somehow mined before the snapshot, we will use block #555400 instead.
